@@ -1,0 +1,10 @@
+{
+  "name": "PAD A.L.G BETA 0.1",
+  "short_name": "PAD A.L.G",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#171717",
+  "description": "Sistema de prueba para Asadero Los Gordos",
+  "icons": []
+}

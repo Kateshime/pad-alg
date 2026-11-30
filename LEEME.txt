@@ -1,0 +1,13 @@
+PAD A.L.G BETA 0.1
+
+Contenido:
+- index.html: prototipo funcional adaptable a móvil.
+- manifest.webmanifest y sw.js: base para instalar como PWA.
+
+IMPORTANTE:
+1. Esta versión guarda el plano y estados de prueba en el almacenamiento local del navegador.
+2. Cocina y Piso comparten estado dentro del mismo navegador/dispositivo.
+3. Todavía NO sincroniza entre dispositivos. Eso requiere backend en tiempo real y autenticación.
+4. El plano incluido es provisional y editable; debe ajustarse sobre el croquis/fotos originales antes de considerarlo fiel al local.
+5. Para instalarlo como PWA hay que publicarlo en un hosting HTTPS. Después se abre el enlace en Safari/Chrome y se agrega a pantalla de inicio.
+6. No es todavía un APK Android ni un IPA iOS firmado.
