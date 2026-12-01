@@ -1,13 +1,26 @@
-PAD A.L.G BETA 0.1
+PAD A.L.G BETA 0.2 - Prototipo de pruebas
 
 Contenido:
-- index.html: prototipo funcional adaptable a móvil.
-- manifest.webmanifest y sw.js: base para instalar como PWA.
+- index.html: aplicación
+- manifest.webmanifest: datos PWA
+- sw.js: cache/service worker
 
-IMPORTANTE:
-1. Esta versión guarda el plano y estados de prueba en el almacenamiento local del navegador.
-2. Cocina y Piso comparten estado dentro del mismo navegador/dispositivo.
-3. Todavía NO sincroniza entre dispositivos. Eso requiere backend en tiempo real y autenticación.
-4. El plano incluido es provisional y editable; debe ajustarse sobre el croquis/fotos originales antes de considerarlo fiel al local.
-5. Para instalarlo como PWA hay que publicarlo en un hosting HTTPS. Después se abre el enlace en Safari/Chrome y se agrega a pantalla de inicio.
-6. No es todavía un APK Android ni un IPA iOS firmado.
+Funciones nuevas para prueba:
+- Plano: modo operación y modo edición separados
+- Tocar mesa abre pantalla independiente de mesa
+- Crear cuentas por mesa (varias cuentas por mesa)
+- Añadir platillos personalizados con cantidad y precio
+- Enviar comanda a Cocina y Piso
+- Estados de cocina (pendiente, preparación, listo) y Piso (entregado)
+- Registrar pagos parciales/completos en efectivo, tarjeta y transferencia
+- Cierre de cuenta bloqueado si hay saldo pendiente
+- Sin comandas ficticias precargadas
+
+Limitaciones:
+- Guarda datos localmente en el dispositivo (localStorage)
+- No sincroniza entre dispositivos
+- No contiene menú oficial, catálogo de productos ni extras configurables
+- No es versión de operación comercial; es una beta de prueba
+- No hay respaldo remoto; limpiar datos del navegador puede borrar la prueba
+
+Para publicar: subir los archivos de esta carpeta a la raíz del repositorio pad-alg y confirmar commit.
